@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <text x="200" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="500" font-size="36" letter-spacing="6" fill="#1A1A1A" text-anchor="middle">CITY QUEEN</text>
+  <line x1="140" y1="65" x2="260" y2="65" stroke="#C9A96E" stroke-width="1.5"/>
+</svg>
